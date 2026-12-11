@@ -1,0 +1,10 @@
+{
+  "description": "Play a nostalgic Nokia-inspired Snake game with responsive keyboard and touch controls, score tracking, and classic monochrome pixel graphics.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
